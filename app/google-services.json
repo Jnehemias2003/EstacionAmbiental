@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "741748450368",
+    "firebase_url": "https://estacionambientalfinal-default-rtdb.firebaseio.com",
+    "project_id": "estacionambientalfinal",
+    "storage_bucket": "estacionambientalfinal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741748450368:android:96bae77c6e120ba769eba5",
+        "android_client_info": {
+          "package_name": "com.example.estacionambiental"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "741748450368-6o4c74kqifjthdmvoig2vfd7se5k3m4q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpbU7K6SvPqfmSBSPoiTaGsiPEhlhSaYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "741748450368-6o4c74kqifjthdmvoig2vfd7se5k3m4q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
